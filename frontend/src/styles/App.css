@@ -1,0 +1,29 @@
+.app-container{
+    min-height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.app-header {
+    background-color: #000000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-title {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.app-header p {
+    margin: 5px 0 0 0;
+    font-size: 0.94rem;
+    opacity: 0.9;
+}
+
+.page-content {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}

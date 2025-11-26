@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['tomate']
+
+roboflow:
+  workspace: work-qa86g
+  project: tomato_segmentation-ihqpo
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/work-qa86g/tomato_segmentation-ihqpo/dataset/1

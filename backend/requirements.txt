@@ -1,0 +1,10 @@
+flask
+flask-cors
+tensorflow==2.13.0
+pillow
+numpy
+ultralytics
+opencv-python-headless
+sqlalchemy
+psycopg2-binary
+python-dotenv

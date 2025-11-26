@@ -1,0 +1,32 @@
+
+.statistics-container {
+    display: grid;
+    padding: 20px 10px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 20px;
+    text-align: left;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.icon-card {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.value-card {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.label-card {
+    color: #000000;
+    font-size: 1rem;
+}

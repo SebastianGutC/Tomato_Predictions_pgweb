@@ -1,0 +1,129 @@
+
+.loading-container {
+  text-align: center;
+  padding: 50px;
+}
+
+.loading-container p{
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.load-icon{
+    animation: spin 2s linear infinite;
+    font-size: 3rem;
+}
+
+.title-content {
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.page-title {
+  color: #000000;
+  font-size: 35px;
+  margin: 0;
+}
+
+.filter {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.filter h3 {
+  margin-bottom: 6px;
+  font-size: 20px;
+  color: #000000;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.predictions-grid h3 {
+    margin-bottom: 20px;
+    color: #000000;
+    font-size: 20px;
+}
+
+.btn-refresh {
+  padding: 10px 20px;
+  background-color: #000000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;  
+}
+
+.predictions-empty {
+  background-color: white;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  color: #666666;
+  font-size: 18px;
+}
+
+.icon-empty{
+    font-size: 3rem;
+    margin-bottom: 9px;
+}
+
+.predictions-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  background-color: #f0f0f0;
+  color: #666;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: normal;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+
+.filter-btn:hover:not(.active) {
+  background-color: #e6e6e6;
+}
+
+
+.filter-btn.active {
+  background-color: #000000;
+  color: white;
+  font-weight: bold;
+}
+
+
+.filter-span {
+  background-color: #ddd;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+
+.filter-btn.active .filter-span {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: white;
+}

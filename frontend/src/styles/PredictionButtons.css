@@ -1,0 +1,37 @@
+
+.prediction-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.predict-btn {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 45px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  background-color: #000000;
+}
+
+
+.predict-btn:hover:not(.disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+    background-color: #ff7214;
+}
+
+
+.predict-btn.disabled,
+.predict-btn:disabled {
+  background-color: #ccc !important;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}

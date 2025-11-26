@@ -1,0 +1,6 @@
+{
+  "damaged": 0,
+  "old": 1,
+  "ripe": 2,
+  "unripe": 3
+}

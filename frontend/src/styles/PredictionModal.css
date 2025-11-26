@@ -1,0 +1,109 @@
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+
+.modal-container {
+  background-color: white;
+  border-radius: 10px;
+  max-width: 900px;
+  width: 100%;
+  max-height: 90vh;
+  overflow: auto;
+  position: relative;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #ff1100;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.modal-content {
+  padding: 30px;
+}
+
+.modal-title {
+  margin-bottom: 10px;
+  color: #000000;
+  font-size: 25px;
+  gap: 34px;
+}
+
+.modal-image-container {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.modal-image {
+  max-width: 100%;
+  max-height: 320px;
+  border: 3px solid #ddd;
+  border-radius: 8px;
+}
+
+
+.seg-detect h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.segment-box {
+  padding: 10px;
+  font-size: 18px;
+  background-color: #ffeda7;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.clas-detect h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.classify-box {
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.classify-unripe {
+  background-color: #c6f071;
+}
+
+.classify-ripe {
+  background-color: #ef754f;
+}
+
+.classify-damaged {
+  background-color: #5261ba;
+}
+
+.classify-old {
+  background-color: #f0ca82;
+}
+
+.classify-label {
+  font-size: 1.2rem;
+}
